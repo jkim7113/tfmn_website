@@ -4,7 +4,7 @@
   "use strict";
   var NS = "http://www.w3.org/2000/svg";
   var pages = [window.DEMO || [], window.DEMO_ADV || []];   // Basics, Advanced
-  var data = pages[0];
+  var data = pages[1];   // starts on Advanced
   var groups = [];
   var ink = document.getElementById("ink");
   var answersG = document.getElementById("answers");
